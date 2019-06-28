@@ -14,6 +14,13 @@ Welcome to the OpenCL_wavefront wiki!
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.0.0.2567) | 49.4896 | 48.8869 | N/A | N/A | 2.54822 |
 
 ## Sync on Dev
+| CPU/GPU | OS | OCL (driver) | Sync on Host | (no Sync) | raster scan (no fence) | diagonal (no fence) |
+|---------|--|-|-|-|-|-|
+| NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) | 0.805087 |  |  |  |
+| Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 2.10498 |  |  |  |
+| Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 2.57419 | 0.564988  | 10.8554 (8.48727) | 1.52295 (1.06553) |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.72283 |  |  |  |
+| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.0.0.2567) | 2.54822 |  |  |  |
 
 
 # GPU specs
