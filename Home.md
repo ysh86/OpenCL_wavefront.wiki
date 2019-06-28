@@ -5,12 +5,66 @@ Welcome to the OpenCL_wavefront wiki!
 [msec]
 
 ## Sync on Host
-| CPU/GPU | OS | OCL(driver) | initial | after refactoring | use enqueueNDRangeKernel() | bug fix: only one horizontal workgroup | shorten the number of vertical workgroups |
+| CPU/GPU | OS | OCL (driver) | initial | after refactoring | use enqueueNDRangeKernel() | bug fix: only one horizontal workgroup | shorten the number of vertical workgroups |
 |---------|--|-|-|-|-|-|-|
-| NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2(388.13) | 5.55858 | 6.22121 | N/A | N/A | 0.805087 |
-| Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2(Nov  9 2017 18:56:36) | 132.65 | N/A | N/A | N/A | 2.10498 |
-| Gen8 | macOS | 1.2() | N/A | N/A | N/A | N/A | 2.6??? |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0(22.20.16.4836) | 44.5259 | 49.9032 | 44.6679 | 1.94808 | 1.72283 |
-| Intel Core i5-6500 (Skylake) | Win 10 | 2.0(7.0.0.2567) | 49.4896 | 48.8869 | N/A | N/A | 2.54822 |
+| NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) | 5.55858 | 6.22121 | N/A | N/A | 0.805087 |
+| Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 132.65 | N/A | N/A | N/A | 2.10498 |
+| Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 101.40 | N/A | N/A | N/A | 2.57419 |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 44.5259 | 49.9032 | 44.6679 | 1.94808 | 1.72283 |
+| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.0.0.2567) | 49.4896 | 48.8869 | N/A | N/A | 2.54822 |
 
 ## Sync on Dev
+
+
+# GPU specs
+
+| GPU | GFLOPS (boost) | VRAM GB/s | Shared GB/s | [flops/fetch] | memo |
+|-----|----------------|-----------|-------------|---------------|------|
+| NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   | |
+| NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
+| Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
+| Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
+| Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 21.3| -    | 75.7 | DDR4 34.1[GB/s] |
+
+ZOTAC 1060 AMP
+------------------------------------
+### GFLOPS
+* 1280[cores] * 1.556[GHz] * 2[flops/clock] = 3.983[TFLOPS]
+* 1280[cores] * 1.771[GHz(Boost)] * 2[flops/clock] = 4.534[TFLOPS]
+### memory
+* Global 192[bit] * 4[GHz] * 2[DDR] = 192[GB/s]
+* Shared 1.556[Gfloat/s] * 32[banks] * 10[SMs] * 4[bytes/float] = 1992[GB/s]
+### ratio = flops:bandwidth
+* Global 3983[GFLOPS] : 192/4[Gfloat/s] = 83[flops/float fetch]
+* Shared 3983[GFLOPS] : 1992/4[Gfloat/s] = 8[flops/float fetch]
+
+MSI GT 1030 (just 1/4)
+----------------------------
+### GFLOPS
+* 384[cores] * 1.265[GHz] * 2[flops/clock] = 0.972[TFLOPS]
+* 384[cores] * 1.518[GHz(Boost)] * 2[flops/clock] = 1.166[TFLOPS]
+### memory
+* Global 64[bit] * 3.003[GHz] * 2[DDR] = 48[GB/s]
+### ratio = flops:bandwidth
+* Global 972[GFLOPS] : 48/4[Gfloat/s] = 81[flops/float fetch]
+
+MacBook Pro (Retina, 13-inch, Late 2013)
+-----------------------------------------------
+* CPU: Haswell i5-4258U 2C4T @ 2.40GHz, 25.6[GB/s]
+* GPU: Iris Graphics 5100 gen7.5
+    * 40[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10GHz = 704[GFLOPS]
+    * 704[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 110 [flops/float]
+
+MacBook Pro (Retina, 13-inch, Early 2015)
+------------------------------------------------
+* CPU: Broadwell i5-5287U 2C4T @ 2.9GHz, 25.6[GB/s]
+* GPU: Iris Graphics 6100 gen8
+    * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10 GHz = 844.8[GFLOPS]
+    * 844.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 132 [flops/float]
+
+Desktop (2017/1)
+---------------------------------------------------
+* CPU: Skylake i5-6500 4C4T @ 3.20GHz(3.60GHz), 21.3[GB/s](Max 34.1[GB/s])
+* GPU: HD Graphics 530 gen9 (SIMT scalar)
+    * 24[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=192) * 2[OPs(MAD)/clock] * 1.05 GHz = 403.2[GFLOPS]
+    * 403.2[GFLOPS] / (21.3[GB/s] / sizeof(float)) = 75.7[flops/float]
