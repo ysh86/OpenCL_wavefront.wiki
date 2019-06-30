@@ -29,7 +29,7 @@ Welcome to the OpenCL_wavefront wiki!
 |---------|----|--------------|---------------------|
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.38985 (1.20975) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 1.32079 (1.11204) |
-| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (???) |  |
+| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | 1.32171 (1.11121) |
 
 
 # GPU specs
