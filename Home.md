@@ -14,6 +14,8 @@ Welcome to the OpenCL_wavefront wiki!
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.0.0.2567) | 49.4896 | 48.8869 | N/A | N/A | 2.54822 |
 
 ## Sync on Dev
+
+### OpenCL 1.2
 | CPU/GPU | OS | OCL (driver) | Sync on Host | (no Sync) | raster scan (no fence) | diagonal (no fence) |
 |---------|--|-|-|-|-|-|
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) | 0.805087 | 0.062368 | 1.5012 | 0.263713 (0.250944) |
@@ -21,6 +23,13 @@ Welcome to the OpenCL_wavefront wiki!
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 2.57419 | 0.564988 | 10.8554 (8.48727) | 1.52295 (1.06553) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.72283 | 0.405238 | 8.11405 | 1.43025 (1.25452) |
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.0.0.2567) | 2.54822 | 0.51309 | (failed) | (failed) |
+
+### OpenCL 2.x
+| CPU/GPU | OS | OCL (driver) | diagonal (no fence) |
+|---------|----|--------------|---------------------|
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.38985 (1.20975) |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 1.32079 (1.11204) |
+| Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (???) |  |
 
 
 # GPU specs
