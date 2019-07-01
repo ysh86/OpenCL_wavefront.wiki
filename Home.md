@@ -5,7 +5,7 @@ Welcome to the OpenCL_wavefront wiki!
 [msec]
 
 ## Sync on Host
-| CPU/GPU | OS | OCL (driver) | initial | after refactoring | use enqueueNDRangeKernel() | bug fix: only one horizontal workgroup | shorten the number of vertical workgroups |
+| CPU/GPU | OS | OCL (driver) | initial | after refactoring | use enqueueNDRangeKernel() | bug fix: only one horizontal workgroup | [shorten the number of vertical workgroups](https://github.com/ysh86/OpenCL_wavefront/releases/tag/v0.0.1) |
 |---------|--|-|-|-|-|-|-|
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) | 5.55858 | 6.22121 | N/A | N/A | 0.805087 |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 132.65 | N/A | N/A | N/A | 2.10498 |
@@ -16,7 +16,7 @@ Welcome to the OpenCL_wavefront wiki!
 ## Sync on Dev
 
 ### OpenCL 1.2
-| CPU/GPU | OS | OCL (driver) | Sync on Host | (no Sync) | raster scan (no fence) | diagonal (no fence) |
+| CPU/GPU | OS | OCL (driver) | [Sync on Host](https://github.com/ysh86/OpenCL_wavefront/releases/tag/v0.0.1) | ([no Sync](https://github.com/ysh86/OpenCL_wavefront/releases/tag/v0.1.0)) | [raster scan](https://github.com/ysh86/OpenCL_wavefront/releases/tag/v0.1.0) (no fence) | [diagonal](https://github.com/ysh86/OpenCL_wavefront/releases/tag/v0.2.0) (no fence) |
 |---------|--|-|-|-|-|-|
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) | 0.805087 | 0.062368 | 1.5012 | 0.263713 (0.250944) |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 2.10498 | 0.742715 | (failed) | (failed) |
