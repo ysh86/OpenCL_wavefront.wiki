@@ -42,6 +42,7 @@ Welcome to the OpenCL_wavefront wiki!
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 21.3| -    | 75.7 | DDR4 34.1[GB/s] |
+| Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 21.3| -    | 76.9 | DDR4 34.1[GB/s] |
 
 ZOTAC 1060 AMP
 ------------------------------------
@@ -82,6 +83,9 @@ MacBook Pro (Retina, 13-inch, Early 2015)
 Desktop (2017/1)
 ---------------------------------------------------
 * CPU: Skylake i5-6500 4C4T @ 3.20GHz(3.60GHz), 21.3[GB/s](Max 34.1[GB/s])
+    * 4[cores] * 2[pipes] * (256 / 32)[AVX2] * 2[OPs/clock] * 3.2 GHz = 409.6[GFLOPS]
+    * 4[cores] * 2[pipes] * (256 / 32)[AVX2] * 2[OPs/clock] * 3.6 GHz = 460.8[GFLOPS]
+    * 409.6[GFLOPS] / (21.3[GB/s] / sizeof(float)) = 76.9[flops/float]
 * GPU: HD Graphics 530 gen9 (SIMT scalar)
     * 24[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=192) * 2[OPs(MAD)/clock] * 1.05 GHz = 403.2[GFLOPS]
     * 403.2[GFLOPS] / (21.3[GB/s] / sizeof(float)) = 75.7[flops/float]
