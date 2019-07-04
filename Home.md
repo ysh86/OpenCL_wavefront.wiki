@@ -28,6 +28,7 @@ Welcome to the OpenCL_wavefront wiki!
 ### OpenCL 2.x
 | CPU/GPU | OS | OCL (driver) | diagonal (no fence) |
 |---------|----|--------------|---------------------|
+| AMD Radeon RX 550 640SP              | Win 10 | 2.0 (2841.19) | 0.330398 (no diff???) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.38985 (1.20975) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 1.32079 (1.11204) |
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | (failed) |
@@ -39,7 +40,7 @@ Welcome to the OpenCL_wavefront wiki!
 |-----|----------------|-----------|-------------|---------------|------|
 | NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   | |
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
-| AMD Radeon RX 550                         | 1126 (1281)  | 96  | -    | 47   | |
+| AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 21.3| -    | 75.7 | DDR4 34.1[GB/s] |
@@ -73,15 +74,15 @@ Pascal (GP108-300)
 
 RD-RX550-E2GB/OC
 ----------------------------
-Polaris 12 (GCN 1.3, 4th gen)
+Baffin LE (Polaris 12, GCN 1.3 4th gen)
 
 ### GFLOPS
-* 512[cores] * 1.100[GHz] * 2[flops/clock] = 1.126[TFLOPS]
-* 512[cores] * 1.190[GHz(Boost)] * 2[flops/clock] = 1.218[TFLOPS]
+* 640[cores] * 1.100[GHz] * 2[flops/clock] = 1.408[TFLOPS]
+* 640[cores] * 1.190[GHz(Boost)] * 2[flops/clock] = 1.523[TFLOPS]
 ### memory
 * Global 128[bit] * 3.000[GHz] * 2[DDR] = 96[GB/s]
 ### ratio = flops:bandwidth
-* Global 1126[GFLOPS] : 96/4[Gfloat/s] = 47[flops/float fetch]
+* Global 1408[GFLOPS] : 96/4[Gfloat/s] = 59[flops/float fetch]
 
 MacBook Pro (Retina, 13-inch, Late 2013)
 -----------------------------------------------
