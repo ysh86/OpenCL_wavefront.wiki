@@ -39,6 +39,7 @@ Welcome to the OpenCL_wavefront wiki!
 |-----|----------------|-----------|-------------|---------------|------|
 | NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   | |
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
+| AMD Radeon RX 550                         | 1126 (1281)  | 96  | -    | 47   | |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | 704         | 25.6| -    | 110  | |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 21.3| -    | 75.7 | DDR4 34.1[GB/s] |
@@ -46,6 +47,8 @@ Welcome to the OpenCL_wavefront wiki!
 
 ZOTAC 1060 AMP
 ------------------------------------
+Pascal
+
 ### GFLOPS
 * 1280[cores] * 1.556[GHz] * 2[flops/clock] = 3.983[TFLOPS]
 * 1280[cores] * 1.771[GHz(Boost)] * 2[flops/clock] = 4.534[TFLOPS]
@@ -58,6 +61,8 @@ ZOTAC 1060 AMP
 
 MSI GT 1030 (just 1/4)
 ----------------------------
+Pascal (GP108-300)
+
 ### GFLOPS
 * 384[cores] * 1.265[GHz] * 2[flops/clock] = 0.972[TFLOPS]
 * 384[cores] * 1.518[GHz(Boost)] * 2[flops/clock] = 1.166[TFLOPS]
@@ -65,6 +70,18 @@ MSI GT 1030 (just 1/4)
 * Global 64[bit] * 3.003[GHz] * 2[DDR] = 48[GB/s]
 ### ratio = flops:bandwidth
 * Global 972[GFLOPS] : 48/4[Gfloat/s] = 81[flops/float fetch]
+
+RD-RX550-E2GB/OC
+----------------------------
+Polaris 12 (GCN 1.3, 4th gen)
+
+### GFLOPS
+* 512[cores] * 1.100[GHz] * 2[flops/clock] = 1.126[TFLOPS]
+* 512[cores] * 1.190[GHz(Boost)] * 2[flops/clock] = 1.218[TFLOPS]
+### memory
+* Global 128[bit] * 3.000[GHz] * 2[DDR] = 96[GB/s]
+### ratio = flops:bandwidth
+* Global 1126[GFLOPS] : 96/4[Gfloat/s] = 47[flops/float fetch]
 
 MacBook Pro (Retina, 13-inch, Late 2013)
 -----------------------------------------------
