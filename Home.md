@@ -87,14 +87,14 @@ Baffin LE (Polaris 12, GCN 1.3 4th gen)
 
 MacBook Pro (Retina, 13-inch, Late 2013)
 -----------------------------------------------
-* CPU: Haswell i5-4258U 2C4T @ 2.40GHz, 25.6[GB/s]
+* CPU: Haswell i5-4258U 2C4T @ 2.4GHz(2.9GHz), 25.6[GB/s]
 * GPU: Iris Graphics 5100 gen7.5
     * 40[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10GHz = 704[GFLOPS]
     * 704[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 110 [flops/float]
 
 MacBook Pro (Retina, 13-inch, Early 2015)
 ------------------------------------------------
-* CPU: Broadwell i5-5287U 2C4T @ 2.9GHz, 25.6[GB/s]
+* CPU: Broadwell i5-5287U 2C4T @ 2.9GHz(3.3GHz), 25.6[GB/s]
 * GPU: Iris Graphics 6100 gen8
     * 48[EU] * 2[FPU/EU] * 4[SIMD/FPU] * 2[OPs(MAD)/clock] * 1.10 GHz = 844.8[GFLOPS]
     * 844.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 132 [flops/float]
