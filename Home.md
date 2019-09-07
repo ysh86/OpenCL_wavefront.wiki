@@ -108,3 +108,12 @@ Desktop (2017/1)
 * GPU: HD Graphics 530 gen9 (SIMT scalar)
     * 24[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=192) * 2[OPs(MAD)/clock] * 1.05 GHz = 403.2[GFLOPS]
     * 403.2[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 63.0[flops/float]
+
+Desktop Sub (2013)
+---------------------------------------------------
+* CPU: IvyBridge i3-3225 2C4T @ 3.30GHz, 25.6[GB/s]
+    * 2[cores] * 2[ports] * (256 / 32)[AVX] * 2[OPs(MAD)/clock] * 3.3 GHz = 211.2[GFLOPS]
+    * 211.2[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 33.0[flops/float]
+* GPU: HD Graphics 4000 gen7 (vector)
+    * 16[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=128) * 2[OPs(MAD)/clock] * 1.05 GHz = 268.8[GFLOPS]
+    * 268.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 42.0[flops/float]
