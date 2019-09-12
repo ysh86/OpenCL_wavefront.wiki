@@ -115,6 +115,7 @@ Desktop Sub (2013)
     * 2[cores] * 2[ports] * (256 / 32)[AVX] * 1[OPs(Mul or Add)/clock] * 3.3 GHz = 105.6[GFLOPS]
     * 105.6[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 16.5[flops/float]
     * 4[cores] * 2[ports] * (256 / 32)[AVX] * 1[OPs(Mul or Add)/clock] * 2.5 GHz = 160.0[GFLOPS]
+    * 4[cores] * 2[ports] * (256 / 32)[AVX] * 1[OPs(Mul or Add)/clock] * 3.09 GHz = 197.8[GFLOPS]
     * 4[cores] * 2[ports] * (256 / 32)[AVX] * 1[OPs(Mul or Add)/clock] * 3.7 GHz = 236.8[GFLOPS]
     * 236.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 37.0[flops/float]
 * GPU: HD Graphics 4000 gen7 (vector)
