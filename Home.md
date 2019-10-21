@@ -49,7 +49,7 @@ Welcome to the OpenCL_wavefront wiki!
 
 ZOTAC 1060 AMP
 ------------------------------------
-Pascal
+Pascal CC6.1
 
 ### GFLOPS
 * 1280[cores] * 1.556[GHz] * 2[flops/clock] = 3.983[TFLOPS]
@@ -63,7 +63,7 @@ Pascal
 
 MSI GT 1030 (just 1/4)
 ----------------------------
-Pascal (GP108-300)
+Pascal CC6.1 (GP108-300)
 
 ### GFLOPS
 * 384[cores] * 1.265[GHz] * 2[flops/clock] = 0.972[TFLOPS]
@@ -123,3 +123,7 @@ Desktop Sub (2013)
     * 268.8[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 42.0[flops/float]
     * 16[EU] * 2[FPU/EU] * 4[SIMD/FPU] (=128) * 2[OPs(MAD)/clock] * 1.15 GHz = 294.4[GFLOPS]
     * 294.4[GFLOPS] / (25.6[GB/s] / sizeof(float)) = 46.0[flops/float]
+* GPU: MSI GT 710 2GD3H LP, Kepler GK208 CC3.5 (about 1/12)
+    * 192[cores] * 0.954[GHz] * 2[flops/clock] = 0.3663[TFLOPS]
+    * Global 64[bit] * 0.800[GHz] * 2[DDR] = 12.8[GB/s]
+    * 366.3[GFLOPS] / (12.8[GB/s] / sizeof(float)) = 114[flops/float]
