@@ -39,6 +39,7 @@ Welcome to the OpenCL_wavefront wiki!
 
 | GPU | GFLOPS (boost) | VRAM GB/s | Shared GB/s | [flops/fetch] | memo |
 |-----|----------------|-----------|-------------|---------------|------|
+| NVIDIA GeForce RTX 2060 Super             | 6397 (7181) | 448 | -    | 57   | |
 | NVIDIA GeForce GTX 1060 6GB               | 3983 (4534) | 192 | 1992 | 83   | |
 | NVIDIA GeForce GT 1030                    | 972 (1166)  | 48  | -    | 81   | |
 | AMD Radeon RX 550 640SP                   | 1408 (1523) | 96  | -    | 59   | |
@@ -46,6 +47,18 @@ Welcome to the OpenCL_wavefront wiki!
 | Intel Iris Graphics 6100 (Broadwell Gen8) | 844.8       | 25.6| -    | 132  | |
 | Intel HD Graphics 530 (Skylake Gen9)      | 403.2       | 25.6| -    | 64.0 | DDR4 34.1[GB/s] |
 | Intel Core i5-6500 (Skylake) | 409.6 (460.8) | 25.6| -    | 63.0 | DDR4 34.1[GB/s] |
+
+ELSA GeForce RTX 2060 Super S.A.C
+------------------------------------
+Turing CC7.5
+
+### GFLOPS
+* 2176[cores] * 1.470[GHz] * 2[flops/clock] = 6.397[TFLOPS]
+* 2176[cores] * 1.650[GHz(Boost)] * 2[flops/clock] = 7.181[TFLOPS]
+### memory
+* Global 256[bit] * 7[GHz] * 2[DDR] = 448[GB/s]
+### ratio = flops:bandwidth
+* Global 6397[GFLOPS] : 448/4[Gfloat/s] = 57[flops/float fetch]
 
 ZOTAC 1060 AMP
 ------------------------------------
