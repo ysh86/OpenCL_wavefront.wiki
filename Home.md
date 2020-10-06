@@ -21,7 +21,7 @@ Welcome to the OpenCL_wavefront wiki!
 | NVIDIA GeForce RTX 2060 Super | Win 10 | 1.2 (456.55) | - | - | - |  |
 | NVIDIA GeForce GTX 1060 6GB | Win 10 | 1.2 (388.13) | 0.805087 | 0.062368 | 1.5012 | 0.263713 (0.250944) |
 | AMD Radeon RX 550 640SP     | Win 10 | 2.0 (2841.19)| 0.896576 | N/A      | N/A    | 0.688567 (0.645728) |
-| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | macOS | 1.2 (Jul 6 2020 11:56:19) | - | - | - | 0.924316 |
+| Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | macOS | 1.2 (Jul 6 2020 11:56:19) | - | - | - | 0.924316 (0.922376) |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 2.57419 | 0.564988 | 10.8554 (8.48727) | 1.52295 (1.06553) |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 2.10498 | 0.742715 | (failed) | (failed) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 0.918221??? | 0.31925 | 7.70785 (6.51216) | 1.34826 (1.13885) |
