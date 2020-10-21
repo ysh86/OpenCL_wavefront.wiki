@@ -33,7 +33,7 @@ Welcome to the OpenCL_wavefront wiki!
 | CPU/GPU | OS | OCL (driver) | diagonal (no fence) |
 |---------|----|--------------|---------------------|
 | AMD Radeon RX 550 640SP              | Win 10 | 2.0 (2841.19) | 0.330398 (no diff???) |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | () |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | (failed) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 1.32079 (1.11204) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.38985 (1.20975) |
 | Intel Core i5-6500 (Skylake) | Win 10 | 2.0 (7.6.0.716) | (failed) |
