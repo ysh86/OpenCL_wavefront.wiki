@@ -24,7 +24,7 @@ Welcome to the OpenCL_wavefront wiki!
 | Intel Iris Plus Graphics 645 (Coffee Lake Gen9) | macOS | 1.2 (Jul 6 2020 11:56:19) | - | - | - | 0.924316 (0.922376) |
 | Intel Iris Graphics 6100 (Broadwell Gen8) | macOS | 1.2 (Nov 13 2017 23:30:00) | 2.57419 | 0.564988 | 10.8554 (8.48727) | 1.52295 (1.06553) |
 | Intel Iris Graphics 5100 (Haswell Gen7.5) | macOS | 1.2 (Nov  9 2017 18:56:36) | 2.10498 | 0.742715 | (failed) | (failed) |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | - | - | - | 1.54838 (-) |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | - | - | - | 1.50254 (-) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | - | - | - | 1.33255 (1.12195) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 0.918221??? | 0.31925 | 7.70785 (6.51216) | 1.34826 (1.13885) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.72283 | 0.405238 | 8.11405 | 1.43025 (1.25452) |
@@ -34,7 +34,7 @@ Welcome to the OpenCL_wavefront wiki!
 | CPU/GPU | OS | OCL (driver) | diagonal (no fence) |
 |---------|----|--------------|---------------------|
 | AMD Radeon RX 550 640SP              | Win 10 | 2.0 (2841.19) | 0.330398 (no diff???) |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | 1.32338 (-) |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 3.0 (NEO 27.20.100.8935) | 1.27467 (-) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.1 (NEO 27.20.100.7989) | (failed) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (NEO 25.20.100.6373) | 1.32079 (1.11204) |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 2.0 (22.20.16.4836) | 1.38985 (1.20975) |
